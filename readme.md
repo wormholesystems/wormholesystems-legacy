@@ -1,5 +1,8 @@
 # WormholeSystems
 
+> [!IMPORTANT]
+> WormholeSystems was rewritten in Rust and SvelteKit and now lives at [wormholesystems/wormholesystems](https://github.com/wormholesystems/wormholesystems), running at [wormhole.systems](https://wormhole.systems). The hosted legacy site was shut down on 29 November 2026. This repository is archived: the code stays for reference and is no longer maintained.
+
 [![tests](https://github.com/wormholesystems/wormholesystems-legacy/actions/workflows/tests.yml/badge.svg)](https://github.com/wormholesystems/wormholesystems-legacy/actions/workflows/tests.yml)
 [![linter](https://github.com/wormholesystems/wormholesystems-legacy/actions/workflows/lint.yml/badge.svg)](https://github.com/wormholesystems/wormholesystems-legacy/actions/workflows/lint.yml)
 [![License](https://img.shields.io/github/license/wormholesystems/wormholesystems-legacy)](LICENSE)
